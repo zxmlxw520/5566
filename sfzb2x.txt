@@ -3,10 +3,10 @@
 //永久免费꙰严禁商业꙰仅供测试꙰违者自负!꙰//      
 
 //来源网络，免费分享，请勿追究，谢谢！//
-11.15注意保暖,#genre#
-黑屏卡顿试试,http://cfss.cc/cdn/du/85894.flv
-推荐EXO硬解,http://cfss.cc/cdn/du/85894.flv
-或者IJK软解,http://cfss.cc/cdn/du/85894.flv
+12.02万事皆安,#genre#
+黑屏卡顿试试,http://cfss.cc/cdn/du/122402.flv
+推荐EXO硬解,http://cfss.cc/cdn/du/122402.flv
+或者IJK软解,http://cfss.cc/cdn/du/122402.flv
 套餐选择,https://gh-proxy.org/https://raw.githubusercontent.com/zxmlxw520/5566/refs/heads/main/6%E6%9C%881%E6%97%A5(1).mp4
 🎵点歌台,http://cfss.cc/cdn/du/85894.flv
 🎵周杰伦MV,http://cfss.cc/cdn/du/122402.flv
@@ -16,7 +16,7 @@
 🎵MovieMusic,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/5711200/manifest.m3u8
 ❤️4K视频,http://xjj1.716888.xyz/fenlei/4k/4k.php
 ❥法国时尚,
-CCTV8,http://51.75.118.151:20299/cctv8k.m3u8
+CCTV4K,http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
 湖南4K,http://45.192.97.170:8880/play/20.m3u8
 浙江4K,http://45.192.97.170:8880/play/6561.m3u8
 东方4K,http://45.192.97.170:8880/play/10115.m3u8
@@ -41,9 +41,7 @@ CCTV4K http://192.151.150.154/live/cctv4k.m3u8#http://38.75.136.137:98/gslb/dsdq
 深圳4K,https://cdn3.163189.xyz/163189/szws4k
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 
-中国电影,http://iptv.4666888.xyz/iptv2A.php?id=61
-靖天电影,http://iptv.4666888.xyz/iptv2A.php?id=56
-影迷数位电影,http://iptv.4666888.xyz/iptv2A.php?id=54
+
 龙华电影,https://8.fast.hidns.vip/163189/lhdy
 龙华经典,https://8.fast.hidns.vip/163189/lhjd
 龙华偶像,https://8.fast.hidns.vip/163189/lhox
@@ -88,24 +86,24 @@ CHC家庭影院,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 翡翠台4K,https://cdn3.indevs.in/stream/tvb/fct/
 翡翠台4K,https://cdn3.indevs.in/stream/tvb/fct4k/ 
+翡翠台,http://cc.123.rr.kg/163189/fct
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,http://120.238.84.45:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8
-TVBPlus,https://cdn3.indevs.in/stream/tvb/tvbp/
-天映新加坡,https://10.fast.hidns.vip/163189/typd/
-天映经典,https://10.fast.hidns.vip/163189/ccm/
+TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
+TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
 天映经典,http://cdn3.123.rr.kg/stream/live/ccm/
+明珠台,https://cdn3.indevs.in/stream/tvb/mzt/stream_0.php
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
-華麗翡翠台,https://cdn3.indevs.in/stream/live/jade/
-華麗翡翠台(新加坡),https://cdn3.indevs.in/stream/live/jade/
-TVB星河,https://10.fast.hidns.vip/163189/xinghe/
+華麗翡翠台,https://cc.123.rr.kg/163189/jade
+TVB星河,https://cc.123.rr.kg/163189/tvbxh
 TVB DRAMA翡翠剧集台,http://cc.123.rr.kg/163189/tvbd
 TVB1,http://cc.123.rr.kg/163189/tvb1
 TVB J1,http://cc.123.rr.kg/163189/j1
 无线新闻台,http://cc.123.rr.kg/163189/wxxwt
 无线新闻台,http://cc.123.rr.kg/163189/wxxw
 娱乐新闻台,http://cc.123.rr.kg/163189/ylxw
+重温经典,http://cc.123.rr.kg/163189/cwjd
 VIUTV,https://cdn.123.rr.kg/163189/viu
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
@@ -119,18 +117,14 @@ TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 TVBPlus,https://cdn3.indevs.in/stream/tvb/tvbp/
 明珠台,http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 
-HOY76 EXO软解,https://cdn11.163189.xyz/163189/hoy76
-
-HOY76,http://bziyunshao.synology.me:8891/bysid/76
+HOY76,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709270.m3u8
 HOY77,https://fast.hidns.vip/163189/hoy
 HOY78,https://fast.hidns.vip/163189/hoy78
-海峡卫视,https://10.fast.hidns.vip/163189/hxws/
+广东珠江,https://2.fast.hidns.vip/163189/gdzj
+广东体育,https://2.fast.hidns.vip/163189/gdty
 RTHK31,https://fast.hidns.vip/163189/rthk31
 RTHK32,https://fast.hidns.vip/163189/rthk32
 /
-
-中天新闻,http://iactive-clink.com:8081/live/111ztxw.m3u8
-中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8
 台视新聞,https://live.wcetv.com/hls/m3u8/ttvnews.m3u8
 中天新闻(EXO解码),https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8 
 TVBS新闻(EXO解码),https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
@@ -140,13 +134,7 @@ TVBS新闻(EXO解码),https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/play
 华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 LIVE三立,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
-龙华电影,https://8.fast.hidns.vip/163189/lhdy
-龙华经典,https://8.fast.hidns.vip/163189/lhjd
-龙华偶像,https://8.fast.hidns.vip/163189/lhox
-龙华日韩,https://8.fast.hidns.vip/163189/lhrh
-龙华戏剧,https://8.fast.hidns.vip/163189/lhxj
-龙华洋片,https://8.fast.hidns.vip/163189/lhyp
-龙华卡通,https://8.fast.hidns.vip/163189/lhkt
+
 耀才财经,https://v3.mediacast.hk/webcast/bshdlive-pc/chunklist_w99771165.m3u8
 耀才财经,https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 600新闻台,https://live.xinflix.com/Lshape/tracks-v1a1/mono.m3u8
@@ -189,11 +177,9 @@ momo'tv,rtmp://f13h.mine.nu/sat/tv761
 越南ANTV,http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
 塞浦路斯中文,https://cdn.istoikona.com/ccnrtv/live/playlist.m3u8
 新唐人,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
-美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+
 Wild TV,https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
-BBC Earth,https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist540p.m3u8
-人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-生命电视,http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8 
+
 唯心电视,http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
 APETITO,https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
 AURA,https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
@@ -201,36 +187,7 @@ FITRAH,https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slEN
 JR.,https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
 LEAD,https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
 
-/
-中旺電視,http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
-华语电视,http://38.64.72.148:80/hls/modn/list/4002/chunklist0.m3u8
-東森中國台,http://38.64.72.148/hls/modn/list/2003/playlist.m3u8
-東森超視美洲台,http://38.64.72.148/hls/modn/list/2013/playlist.m3u8
-東森美洲衛視,http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
-東森美洲HD,http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
-TVBS亞洲台,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-TVBS新聞台,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
-民視新聞台,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
-台視新聞台,http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-深圳國際,http://38.64.72.148/hls/modn/list/4007/playlist.m3u8
-海峽衛視,http://38.64.72.148/hls/modn/list/4009/playlist.m3u8
-漢天衛視,http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
-KTSF26洛杉磯三藩市,http://38.64.72.148/hls/modn/list/4026/playlist.m3u8
-美國城市衛視,http://38.64.72.148/hls/modn/list/4028/playlist.m3u8
-中旺電視,http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
-東森中國台,http://38.64.72.148/hls/modn/list/2003/playlist.m3u8
-東森超視美洲台,http://38.64.72.148/hls/modn/list/2013/playlist.m3u8
-東森美洲衛視,http://38.64.72.148/hls/modn/list/2015/playlist.m3u8
-東森美洲HD,http://38.64.72.148/hls/modn/list/2016/playlist.m3u8
-TVBS亞洲台,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-TVBS新聞台,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
-民視新聞台,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
-台視新聞台,http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-深圳國際,http://38.64.72.148/hls/modn/list/4007/playlist.m3u8
-海峽衛視,http://38.64.72.148/hls/modn/list/4009/playlist.m3u8
-漢天衛視,http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
-KTSF26洛杉磯三藩市,http://38.64.72.148/hls/modn/list/4026/playlist.m3u8
-美國城市衛視,http://38.64.72.148/hls/modn/list/4028/playlist.m3u8
+
 🚀港澳台频,#genre#
 卡顿按右换线,https://i.uik.cc/view.php/76bc8f27068f76f69f00a699e5cf73d8.mp4
 推荐EXO硬解,https://i.uik.cc/view.php/76bc8f27068f76f69f00a699e5cf73d8.mp4
@@ -240,12 +197,33 @@ KTSF26洛杉磯三藩市,http://38.64.72.148/hls/modn/list/4026/playlist.m3u8
 凤凰中文,http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1
 凤凰资讯,http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
 翡翠台,http://cc.123.rr.kg/163189/fct
-翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台,http://120.238.84.45:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
-翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-翡翠台,http://gd.wsd.gd.cn:1698/hls/92/index.m3u8
+凤凰中文,https://cc.123.rr.kg/163189/fhzw
+翡翠台,https://cc.123.rr.kg/163189/fct
+无线新闻台,https://cc.123.rr.kg/163189/wxxwt
+无线新闻台,https://cc.123.rr.kg/163189/wxxw
+HOY TV,https://cc.123.rr.kg/163189/hoy
+澳视澳门,https://cc.123.rr.kg/163189/asam
+澳视卫星,https://cc.123.rr.kg/163189/as
+澳门体育,https://cc.123.rr.kg/163189/amty
+澳门综艺,https://cc.123.rr.kg/163189/amzy
+澳门莲花,https://cc.123.rr.kg/163189/amlh
+重温经典,https://cc.123.rr.kg/163189/cwjd
+凤凰资讯,https://cc.123.rr.kg/163189/fhzx
+凤凰香港,https://cc.123.rr.kg/163189/fhhk
+TVB1,https://cc.123.rr.kg/163189/tvb1
+TVBJ1,https://cc.123.rr.kg/163189/j1
+翡翠剧集台,https://cc.123.rr.kg/163189/tvbd
+八度空间,https://cc.123.rr.kg/163189/8tv
+CH5,https://cc.123.rr.kg/163189/ch5
+CH8,https://cc.123.rr.kg/163189/ch8
+CHU,https://cc.123.rr.kg/163189/chu
+华丽翡翠台,https://cc.123.rr.kg/163189/hlfct
+TVB亚洲武侠,https://cc.123.rr.kg/163189/yzwx
+TVB娱乐新闻台,https://cc.123.rr.kg/163189/ylxw
+TVB星河,https://cc.123.rr.kg/163189/tvbxh
+华丽翡翠台(硬字幕),https://cc.123.rr.kg/163189/jade
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
-翡翠台,https://10.fast.hidns.vip/163189/fct/
+
 明珠台,https://10.fast.hidns.vip/163189/mzt/
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
 TVB Plus,https://10.fast.hidns.vip/163189/tvbp/
@@ -283,8 +261,7 @@ NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 NOW新闻台,https://fast.hidns.vip/163189/now
 TVBS Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 唯心電視,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台,http://119.32.12.73:2905/rtp/225.1.101.45:7523
+
 广东珠江,https://2.fast.hidns.vip/163189/gdzj
 广东体育,https://2.fast.hidns.vip/163189/gdty
 
@@ -333,64 +310,258 @@ Wild TV,https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 唯心电视,http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
 
 
-🚀港澳风云,#genre#
-
-SPOTV,http://iptv.4666888.xyz/iptv2A.php?id=2
-astroFootball,http://iptv.4666888.xyz/iptv2A.php?id=4
-智林體育,http://iptv.4666888.xyz/iptv2A.php?id=5
-格斗频道,http://iptv.4666888.xyz/iptv2A.php?id=27
-MYTV,http://iptv.4666888.xyz/iptv2A.php?id=34
-TVB翡翠(馬來),http://iptv.4666888.xyz/iptv2A.php?id=28
-TVB明珠,http://iptv.4666888.xyz/iptv2A.php?id=29
-TVBJ1,http://iptv.4666888.xyz/iptv2A.php?id=26
-TVB1,http://iptv.4666888.xyz/iptv2A.php?id=25
-千禧經典,http://iptv.4666888.xyz/iptv2A.php?id=22
-HOY77,http://iptv.4666888.xyz/iptv2A.php?id=35
-TVB-獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
-TVB翡翠劇集,http://iptv.4666888.xyz/iptv2A.php?id=33
-澳視澳門,http://iptv.4666888.xyz/iptv2A.php?id=41
-中國電影,http://iptv.4666888.xyz/iptv2A.php?id=61
-TVBS新聞,http://iptv.4666888.xyz/iptv2A.php?id=43
-民視,http://iptv.4666888.xyz/iptv2A.php?id=55
-華藝中文,http://iptv.4666888.xyz/iptv2A.php?id=37
-愛奇藝,http://iptv.4666888.xyz/iptv2A.php?id=21
-靖洋戲劇,http://iptv.4666888.xyz/iptv2A.php?id=42
-靖天電影,http://iptv.4666888.xyz/iptv2A.php?id=56
-東森電影,http://iptv.4666888.xyz/iptv2A.php?id=48
-緯來電影,http://iptv.4666888.xyz/iptv2A.php?id=54
-龍華電影,http://iptv.4666888.xyz/iptv2A.php?id=45
-龍華洋片,http://iptv.4666888.xyz/iptv2A.php?id=60
-風雲恐怖電影,http://iptv.4666888.xyz/iptv2A.php?id=59
-ROCK_Action,http://iptv.4666888.xyz/iptv2A.php?id=50
-梦工场动漫,http://iptv.4666888.xyz/iptv2A.php?id=40
-Duck TV兒童卡通,http://iptv.4666888.xyz/iptv2A.php?id=39
-MOMO親子,http://iptv.4666888.xyz/iptv2A.php?id=49
-靖天戲剧,http://iptv.4666888.xyz/iptv2A.php?id=38
-民視綜藝,http://iptv.4666888.xyz/iptv2A.php?id=46
-民視影劇,http://iptv.4666888.xyz/iptv2A.php?id=53
-TVBS精采,http://iptv.4666888.xyz/iptv2A.php?id=47
-東森綜合2,http://iptv.4666888.xyz/iptv2A.php?id=58
-韓流美食料理秀,http://iptv.4666888.xyz/iptv2A.php?id=63
-娛樂百分百,http://iptv.4666888.xyz/iptv2A.php?id=64
-綜藝大贏家,http://iptv.4666888.xyz/iptv2A.php?id=65
-东森新闻,http://iptv.4666888.xyz/iptv2A.php?id=37
-东森财经,http://iptv.4666888.xyz/iptv2A.php?id=42
-东森电影,http://iptv.4666888.xyz/iptv2A.php?id=55
-MOMO亲子,http://iptv.4666888.xyz/iptv2A.php?id=39
-MCE电影,http://iptv.4666888.xyz/iptv2A.php?id=40
-经典财经,http://iptv.4666888.xyz/iptv2A.php?id=41
-华视TV,http://iptv.4666888.xyz/iptv2A.php?id=44
-八大空间,http://iptv.4666888.xyz/iptv2A.php?id=45
-TV5MONDE,http://iptv.4666888.xyz/iptv2A.php?id=46
-幸福空间居家,http://iptv.4666888.xyz/iptv2A.php?id=47
-满汉大餐,http://iptv.4666888.xyz/iptv2A.php?id=48
-时尚运动X,http://iptv.4666888.xyz/iptv2A.php?id=49
-GINX Esports TV,http://iptv.4666888.xyz/iptv2A.php?id=50
-Bloomberg TV,http://iptv.4666888.xyz/iptv2A.php?id=51
-爱尔达,http://iptv.4666888.xyz/iptv2A.php?id=52
-龙华电影,http://iptv.4666888.xyz/iptv2A.php?id=56
-龙华洋片,http://iptv.4666888.xyz/iptv2A.php?id=57
-ELTV生活英语,http://iptv.4666888.xyz/iptv2A.php?id=58
+🚀港澳备用,#genre#
+凤凰资讯台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476958.m3u8
+凤凰香港台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476960.m3u8
+凤凰中文台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8
+HOY76 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709270.m3u8
+HOY77 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/645372.m3u8
+HOY78 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709088.m3u8
+RTHK31 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708707.m3u8
+RTHK32 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
+TVB1,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709426.m3u8
+澳门资讯,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708901.m3u8
+澳视澳门,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708913.m3u8
+澳门Macau,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708914.m3u8
+澳门莲花 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476223.m3u8
+澳视葡文,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709863.m3u8
+澳门综艺,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709864.m3u8
+澳门体育,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709862.m3u8
+RTHK33,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709494.m3u8
+RTHK34,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708892.m3u8
+RTHK35,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477553.m3u8
+新时代1,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709587.m3u8
+新时代2,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709588.m3u8
+新时代西部,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709589.m3u8
+SUPER識食,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709465.m3u8
+SUPER識嘆,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709466.m3u8
+SUPER劇場,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709468.m3u8
+ZooMoo,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709447.m3u8
+中国电影频道,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709675.m3u8
+SUPER FREE,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709446.m3u8
+SUPER煲劇,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709491.m3u8
+CNN,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488932.m3u8
+民視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476986.m3u8
+霹靂台灣台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488941.m3u8
+台視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476982.m3u8
+中視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476983.m3u8
+大愛 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477082.m3u8
+人間衛視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488957.m3u8
+華視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476985.m3u8
+公共電視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476984.m3u8
+公視台語台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476235.m3u8
+Good TV 1台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476227.m3u8
+原住民族電視台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476228.m3u8
+客家電視台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476229.m3u8
+BBC Earth,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477040.m3u8
+DISCOVERY HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476277.m3u8
+動物星球 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477088.m3u8
+旅遊生活頻道 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488939.m3u8
+CN 卡通頻道 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476247.m3u8
+MOMO親子台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477060.m3u8
+東森幼幼台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476246.m3u8
+緯來綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477086.m3u8
+八大第一台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477071.m3u8
+八大綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477069.m3u8
+三立台灣台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477050.m3u8
+三立都會台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476232.m3u8
+東森綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476987.m3u8
+超視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476234.m3u8
+東森購物2台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488988.m3u8
+中天綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477084.m3u8
+東風 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709963.m3u8
+MUCH TV HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709964.m3u8
+AXN HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476296.m3u8
+東森戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476994.m3u8
+八大戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488934.m3u8
+TVBS 歡樂台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8
+緯來戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477067.m3u8
+高點綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709645.m3u8
+JET綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476239.m3u8
+東森購物3台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488989.m3u8
+東森購物1台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488987.m3u8
+壹電視新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488993.m3u8
+年代新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709037.m3u8
+東森新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476998.m3u8
+華視新聞資訊 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476266.m3u8
+民視新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/479210.m3u8
+三立新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/492922.m3u8
+TVBS HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.m3u8
+東森財經新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477062.m3u8
+非凡新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477083.m3u8
+CATCHPLAY 電影台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708881.m3u8
+東森電影台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476995.m3u8
+緯來電影台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477063.m3u8
+龍祥電影台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476979.m3u8
+HBO HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476278.m3u8
+東森洋片台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476997.m3u8
+中天娛樂台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476996.m3u8
+好萊塢電影台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477065.m3u8
+amc最愛電影,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477058.m3u8
+CINEMAX,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476283.m3u8
+緯來體育台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477026.m3u8
+DAZN 1 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/639643.m3u8
+DAZN 2 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476991.m3u8
+博斯運動一台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477034.m3u8
+國興衛視台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476971.m3u8
+寰宇新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476270.m3u8
+緯來育樂台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477081.m3u8
+三立財經新聞台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488992.m3u8
+全球財經台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708894.m3u8
+MTV綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708883.m3u8
+華藏衛視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708959.m3u8
+八大娛樂台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477064.m3u8
+大立電視台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709284.m3u8
+智林體育台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488984.m3u8
+幸福空間居家台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488986.m3u8
+寰宇財經台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488994.m3u8
+台視財經台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476271.m3u8
+亞洲旅遊台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476274.m3u8
+愛爾達體育1台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477037.m3u8
+愛爾達體育2台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477079.m3u8
+博斯高球二台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477073.m3u8
+博斯無限台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477603.m3u8
+博斯運動二台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477029.m3u8
+HBO Signature,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476634.m3u8
+HBO Hits,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476972.m3u8
+DMAX HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708900.m3u8
+歷史頻道 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/525779.m3u8
+BBC Lifestyle HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476671.m3u8
+Lifetime HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708920.m3u8
+亞洲美食頻道,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709072.m3u8
+EYE TV旅遊台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476276.m3u8
+TV5MONDE STYLE HD 生活時尚,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708940.m3u8
+靖天資訊台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476258.m3u8
+靖天綜合台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476259.m3u8
+靖天育樂台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/481789.m3u8
+Smart 知識 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708952.m3u8
+壹電視綜合 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709729.m3u8
+靖天歡樂台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476253.m3u8
+三立戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476288.m3u8
+龍華戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476293.m3u8
+龍華偶像台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708930.m3u8
+靖天戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708958.m3u8
+靖洋戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476285.m3u8
+EYE TV戲劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476287.m3u8
+靖天日本台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476256.m3u8
+tvN HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708937.m3u8
+韓國娛樂台KMTV HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708919.m3u8
+東森購物4台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/493136.m3u8
+鏡電視新聞台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476272.m3u8
+影迷數位紀實台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708908.m3u8
+龍華電影台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476300.m3u8
+靖天映畫 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476302.m3u8
+靖天電影台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476290.m3u8
+龍華洋片 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477076.m3u8
+ROCK Action HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708935.m3u8
+龍華經典台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476294.m3u8
+CinemaWorld HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708895.m3u8
+壹電視電影台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476280.m3u8
+采昌影劇台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708909.m3u8
+影迷數位電影台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708907.m3u8
+ELTV生活英語台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708950.m3u8
+靖洋卡通台Nice Bingo HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476248.m3u8
+靖天卡通台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476249.m3u8
+達文西頻道 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/493134.m3u8
+古典音樂台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709422.m3u8
+CMusic,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708938.m3u8
+中天亞洲臺,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476241.m3u8
+八大精彩,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477035.m3u8
+公視戲劇,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476298.m3u8
+民視影劇,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708947.m3u8
+民視綜藝,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476242.m3u8
+生命電視臺,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709962.m3u8
+金光布袋戲,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708946.m3u8
+龍華日韓,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476231.m3u8
+東森亞洲衛視,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476264.m3u8
+中天新聞台,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477695.m3u8
+凤凰中文,https://cc.123.rr.kg/163189/fhzw
+翡翠台,https://cc.123.rr.kg/163189/fct
+无线新闻台,https://cc.123.rr.kg/163189/wxxwt
+无线新闻台,https://cc.123.rr.kg/163189/wxxw
+翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+HOY 76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+HOY 77,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
+HOY 78,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
+RTHK 32,https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
+TVB J2,https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
+RHK31,https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
+VIUTV,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
+VIUTV6,https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
+明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+TVB 功夫粤,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
+TVB 华语剧,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
+TVB 奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+TVB 星河粤,https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
+TVB1,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
+TVB剧场,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
+TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+TVB戏曲,https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
+NOW新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+NOW星影粤,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
+NOW爆谷粤,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
+NOW华剧,https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
+TVB亚洲剧集,https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
+TVB剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
+TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+天映电影,https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
+天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
+民视影剧,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+纬来电影,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
+靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+龙华偶像,https://hrtv.118138.xyz/hr/6b6Z5Y2O5YG25YOP.m3u8
+龙华戏剧,https://hrtv.118138.xyz/hr/6b6Z5Y2O5oiP5Ymn.m3u8
+龙华电影,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
+龙华经典,https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
+东森洋片,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+中国电影,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
+壹电视电影,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
+THRILL,https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
+TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
+TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
+TVBS欢乐,https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
+TVBS精彩,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
+KMTV,https://hrtv.118138.xyz/hr/S01UVg.m3u8
+Mnews,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
+三立iNEWS,https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
+三立新闻,https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+三立综合,https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
+东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
+东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
+中天娱乐,https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
+中天新闻,https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
+中视,https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
+八大娱乐,https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
+八大综合,https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
+公视,https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
+华视,https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
+华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
+台视,https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
+台视财经,https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
+国家地理,https://hrtv.118138.xyz/hr/5Zu95a625Zyw55CG.m3u8
+寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
+寰宇新闻台湾,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
+年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
+民视,https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+民视台湾,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+民视新闻,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
+民视旅游,https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
+民视第一台,https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+民视综艺,https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+猪哥亮歌厅秀,https://hrtv.118138.xyz/hr/54yq5ZOl5Lqu5q2M5Y6F56eA.m3u8
+美食星球,https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
+靖天国际,https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
+靖天娱乐,https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
+靖天综合,https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
+靖天资讯,https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
+龙华 iE,https://hrtv.118138.xyz/hr/6b6Z5Y2OIGlF.m3u8
+龙华卡通,https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
+龙华日韩,https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
+龙祥时代,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8$官网
 环球电视,http://utv1.hqtvzb.com:9999/hls/world.m3u8$官网
 耀才財經,https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
@@ -573,22 +744,71 @@ CCTV-8K超高清,http://107.150.60.122/live/cctv8k.m3u8
 海南卫视HD,http://107.150.60.122/live/hpws.m3u8
 📺电信专区,#genre#
 按右找不卡的,https://i.uik.cc/view.php/76bc8f27068f76f69f00a699e5cf73d8.mp4
-CCTV1-综合HD,http://112.27.5.218:9901/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV2-财经,http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3-综艺HD,http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV4-国际,http://112.27.5.218:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV5-体育HD,http://112.27.5.218:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV6-电影HD,http://112.27.5.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV7-国防军事,http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV8-电视剧HD,http://112.27.5.218:9901/tsfile/live/faacts/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV9-纪录HD,http://112.27.5.218:9901/tsfile/live/faacts/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV10-科教,http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV11-戏曲,http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV12-社会与法,http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13-新闻,http://112.27.5.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV14-少儿,http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV15-音乐,http://112.27.5.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-16 奥林匹克,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV1综合,http://113.98.11.46:3000/608807420
+CCTV2财经,http://113.98.11.46:3000/631780532
+CCTV3综艺,http://113.98.11.46:3000/624878271
+CCTV4中文国际,http://113.98.11.46:3000/631780421
+CCTV5体育,http://113.98.11.46:3000/641886683
+CCTV5+体育赛事,http://113.98.11.46:3000/641886773
+CCTV6电影,http://113.98.11.46:3000/624878396
+CCTV7国防军事,http://113.98.11.46:3000/673168121
+CCTV8电视剧,http://113.98.11.46:3000/624878356
+CCTV9纪录,http://113.98.11.46:3000/673168140
+CCTV10科教,http://113.98.11.46:3000/624878405
+CCTV11戏曲,http://113.98.11.46:3000/667987558
+CCTV12社会与法,http://113.98.11.46:3000/673168185
+CCTV13新闻,http://113.98.11.46:3000/608807423
+CCTV14少儿,http://113.98.11.46:3000/624878440
+CCTV15音乐,http://113.98.11.46:3000/673168223
+CCTV17农业农村,http://113.98.11.46:3000/673168256
+CCTV4欧洲,http://113.98.11.46:3000/608807419
+CCTV4美洲,http://113.98.11.46:3000/608807416
+CGTN外语纪录,http://113.98.11.46:3000/609006487
+CGTN阿拉伯语,http://113.98.11.46:3000/609154345
+CGTN西班牙语,http://113.98.11.46:3000/609006450
+CGTN法语,http://113.98.11.46:3000/609006476
+CGTN俄语,http://113.98.11.46:3000/609006446
+老故事,http://113.98.11.46:3000/884121956
+发现之旅,http://113.98.11.46:3000/624878970
+CGTN,http://113.98.11.46:3000/609017205
+东方卫视,http://113.98.11.46:3000/651632648
+江苏卫视,http://113.98.11.46:3000/623899368
+广东卫视,http://113.98.11.46:3000/608831231
+北京卫视,http://113.98.11.46:3000/630287636
+辽宁卫视,http://113.98.11.46:3000/630291707
+河北卫视,http://113.98.11.46:3000/962042070
+江西卫视,http://113.98.11.46:3000/783847495
+河南卫视,http://113.98.11.46:3000/790187291
+陕西卫视,http://113.98.11.46:3000/738910838
+大湾区卫视,http://113.98.11.46:3000/608917627
+湖北卫视,http://113.98.11.46:3000/947472496
+吉林卫视,http://113.98.11.46:3000/947472500
+青海卫视,http://113.98.11.46:3000/947472506
+东南卫视,http://113.98.11.46:3000/849116810
+海南卫视,http://113.98.11.46:3000/947472502
+海峡卫视,http://113.98.11.46:3000/849119120
+中国农林卫视,http://113.98.11.46:3000/956904896
+兵团卫视,http://113.98.11.46:3000/956923145
+宁夏卫视,http://113.98.11.46:3000/738910535
+重庆卫视,http://113.98.11.46:3000/738910914
+三沙卫视,http://113.98.11.46:3000/961023778
+黑龙江卫视,http://113.98.11.46:3000/738906901
+CCTV1综合,http://112.27.5.218:9901/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV2财经,http://112.27.5.218:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV3综艺,http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4国际,http://112.27.5.218:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5体育,http://112.27.5.218:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV6电影,http://112.27.5.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV7国防军事,http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV8电视剧,http://112.27.5.218:9901/tsfile/live/faacts/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9纪录,http://112.27.5.218:9901/tsfile/live/faacts/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV10科教,http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV11戏曲,http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV12社会与法,http://112.27.5.218:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13新闻,http://112.27.5.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV14少儿,http://112.27.5.218:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV15音乐,http://112.27.5.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV16奥林匹克,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV17农业农村,http://112.27.5.218:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
 广德一套HD,http://112.27.5.218:9901/tsfile/live/faacts/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 广德二套HD,http://112.27.5.218:9901/tsfile/live/faacts/1020_1.m3u8?key=txiptv&playlive=1&authid=0
